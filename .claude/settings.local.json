@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem \"c:\\\\Users\\\\eduar\\\\freelances\\\\pet-shop\")",
+      "Bash(Select-Object Name, Length, LastWriteTime)"
+    ]
+  }
+}

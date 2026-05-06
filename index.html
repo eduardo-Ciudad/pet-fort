@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pet Fort Rações - As melhores rações para cães e gatos em São José do Rio Preto - SP. Atendimento humanizado, entrega rápida e preço justo.">
+  <meta name="keywords" content="ração para cão, ração para gato, petiscos, acessórios pet, pet shop, São José do Rio Preto, Pet Fort">
+  <meta name="author" content="Pet Fort Rações">
+  <meta property="og:title" content="Pet Fort Rações | São José do Rio Preto - SP">
+  <meta property="og:description" content="As melhores rações, atendimento de confiança e tudo que seu pet precisa com preço justo.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#D9A441">
+
+  <title>Pet Fort Rações | São José do Rio Preto - SP</title>
+
+  <!-- Favicon SVG inline -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== LOADING SCREEN ===================== -->
+  <div id="loading" class="loading">
+    <div class="loading__inner">
+      <div class="loading__paw">🐾</div>
+      <div class="loading__bar">
+        <div class="loading__progress"></div>
+      </div>
+      <p>Carregando...</p>
+    </div>
+  </div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar__container">
+      <a href="#home" class="navbar__logo">
+        <span class="logo__paw">🐾</span>
+        <div class="logo__text">
+          <span class="logo__name">Pet Fort</span>
+          <span class="logo__sub">Rações</span>
+        </div>
+      </a>
+
+      <ul class="navbar__menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Início</a></li>
+        <li><a href="#beneficios" class="nav-link">Benefícios</a></li>
+        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+        <li><a href="#produtos" class="nav-link">Produtos</a></li>
+        <li><a href="#avaliacoes" class="nav-link">Avaliações</a></li>
+        <li><a href="#contato" class="nav-link">Contato</a></li>
+      </ul>
+
+      <a href="https://wa.me/5517988296879" class="btn btn--nav" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        WhatsApp
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero__bg-shapes" aria-hidden="true">
+      <div class="hero__shape hero__shape--1"></div>
+      <div class="hero__shape hero__shape--2"></div>
+      <div class="hero__shape hero__shape--3"></div>
+    </div>
+
+    <div class="hero__paw-deco" aria-hidden="true">
+      <span>🐾</span><span>🐾</span><span>🐾</span>
+    </div>
+
+    <div class="container hero__container">
+      <div class="hero__content" data-parallax="0.3">
+        <div class="hero__badge">
+          <span class="hero__stars">⭐⭐⭐⭐⭐</span>
+          <span>5 estrelas no Google</span>
+        </div>
+
+        <h1 class="hero__title">
+          A ração ideal para quem faz parte da
+          <span class="hero__highlight">sua família.</span>
+        </h1>
+
+        <p class="hero__subtitle">
+          Na Pet Fort você encontra as melhores rações, atendimento de confiança e tudo que seu pet precisa com preço justo.
+        </p>
+
+        <div class="hero__cta">
+          <a href="https://wa.me/5517988296879" class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Falar no WhatsApp
+          </a>
+          <a href="#produtos" class="btn btn--outline btn--lg">
+            Ver produtos
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Floating delivery card -->
+        <div class="hero__float-card hero__float-card--delivery">
+          <span class="float-card__icon">🚚</span>
+          <div class="float-card__text">
+            <strong>Entrega rápida</strong>
+            <span>Para sua região</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__image-frame">
+          <!-- SVG Illustration -->
+          <svg class="hero__svg" viewBox="0 0 520 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cão e gato felizes">
+            <!-- Background circle -->
+            <circle cx="260" cy="260" r="210" fill="#F5E6C8" opacity="0.6"/>
+            <circle cx="260" cy="260" r="170" fill="#F5E6C8" opacity="0.4"/>
+
+            <!-- Dog body -->
+            <ellipse cx="185" cy="340" rx="110" ry="75" fill="#C4956A"/>
+            <!-- Dog head -->
+            <circle cx="265" cy="255" r="72" fill="#C4956A"/>
+            <!-- Dog ears -->
+            <ellipse cx="222" cy="200" rx="28" ry="46" fill="#A07040" transform="rotate(-18 222 200)"/>
+            <ellipse cx="308" cy="200" rx="28" ry="46" fill="#A07040" transform="rotate(18 308 200)"/>
+            <!-- Inner ear -->
+            <ellipse cx="222" cy="202" rx="16" ry="30" fill="#C47860" transform="rotate(-18 222 202)"/>
+            <ellipse cx="308" cy="202" rx="16" ry="30" fill="#C47860" transform="rotate(18 308 202)"/>
+            <!-- Dog eyes -->
+            <circle cx="248" cy="248" r="14" fill="#2B1810"/>
+            <circle cx="282" cy="248" r="14" fill="#2B1810"/>
+            <circle cx="251" cy="244" r="5" fill="white"/>
+            <circle cx="285" cy="244" r="5" fill="white"/>
+            <!-- Dog nose -->
+            <ellipse cx="265" cy="270" rx="14" ry="10" fill="#5C3520"/>
+            <!-- Dog mouth -->
+            <path d="M 252 278 Q 265 292 278 278" stroke="#5C3520" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <!-- Dog tongue -->
+            <ellipse cx="265" cy="289" rx="11" ry="9" fill="#E87070"/>
+            <!-- Dog collar -->
+            <rect x="232" y="318" width="66" height="14" rx="7" fill="#D9A441"/>
+            <!-- Collar tag -->
+            <circle cx="265" cy="332" r="8" fill="#1F1F1F"/>
+            <text x="265" y="336" text-anchor="middle" font-size="8" fill="#D9A441" font-family="sans-serif">★</text>
+            <!-- Dog legs -->
+            <rect x="95" y="375" width="34" height="65" rx="17" fill="#C4956A"/>
+            <rect x="148" y="383" width="34" height="57" rx="17" fill="#C4956A"/>
+            <rect x="202" y="383" width="34" height="57" rx="17" fill="#C4956A"/>
+            <rect x="255" y="375" width="34" height="65" rx="17" fill="#C4956A"/>
+            <!-- Dog tail -->
+            <path d="M 295 320 Q 360 270 352 335 Q 344 368 318 345" fill="#C4956A"/>
+
+            <!-- Cat (right side) -->
+            <ellipse cx="395" cy="375" rx="58" ry="48" fill="#9B9B9B"/>
+            <!-- Cat head -->
+            <circle cx="405" cy="315" r="47" fill="#9B9B9B"/>
+            <!-- Cat ears -->
+            <polygon points="374,285 360,248 392,272" fill="#9B9B9B"/>
+            <polygon points="436,285 450,248 418,272" fill="#9B9B9B"/>
+            <polygon points="376,283 365,254 390,270" fill="#FFBBBB"/>
+            <polygon points="434,283 445,254 420,270" fill="#FFBBBB"/>
+            <!-- Cat eyes -->
+            <ellipse cx="391" cy="313" rx="11" ry="13" fill="#6BC06B"/>
+            <ellipse cx="419" cy="313" rx="11" ry="13" fill="#6BC06B"/>
+            <ellipse cx="391" cy="313" rx="4" ry="11" fill="#1F1F1F"/>
+            <ellipse cx="419" cy="313" rx="4" ry="11" fill="#1F1F1F"/>
+            <circle cx="389" cy="309" r="3.5" fill="white"/>
+            <circle cx="417" cy="309" r="3.5" fill="white"/>
+            <!-- Cat nose -->
+            <polygon points="405,323 399,329 411,329" fill="#FF9999"/>
+            <!-- Cat mouth -->
+            <path d="M 399 329 Q 405 335 411 329" stroke="#CC6666" stroke-width="1.5" fill="none"/>
+            <!-- Cat whiskers -->
+            <line x1="358" y1="323" x2="393" y2="320" stroke="#666" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="358" y1="330" x2="393" y2="328" stroke="#666" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="417" y1="320" x2="452" y2="323" stroke="#666" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="417" y1="328" x2="452" y2="330" stroke="#666" stroke-width="1.5" stroke-linecap="round"/>
+            <!-- Cat collar -->
+            <rect x="378" y="354" width="54" height="12" rx="6" fill="#D9A441"/>
+            <!-- Cat paws -->
+            <ellipse cx="372" cy="418" rx="23" ry="14" fill="#9B9B9B"/>
+            <ellipse cx="420" cy="420" rx="23" ry="14" fill="#9B9B9B"/>
+            <!-- Cat tail -->
+            <path d="M 453 390 Q 500 350 492 420 Q 484 456 462 435" fill="none" stroke="#9B9B9B" stroke-width="20" stroke-linecap="round"/>
+
+            <!-- Paw prints decoration -->
+            <g opacity="0.25" fill="#D9A441">
+              <circle cx="68" cy="145" r="9"/>
+              <circle cx="52" cy="129" r="6"/>
+              <circle cx="68" cy="126" r="6"/>
+              <circle cx="84" cy="129" r="6"/>
+
+              <circle cx="460" cy="160" r="7"/>
+              <circle cx="447" cy="148" r="5"/>
+              <circle cx="460" cy="145" r="5"/>
+              <circle cx="473" cy="148" r="5"/>
+
+              <circle cx="105" cy="458" r="7"/>
+              <circle cx="92" cy="446" r="4.5"/>
+              <circle cx="105" cy="443" r="4.5"/>
+              <circle cx="118" cy="446" r="4.5"/>
+            </g>
+
+            <!-- Floating hearts -->
+            <g opacity="0.7">
+              <path d="M 130 120 C 130 110 142 104 148 115 C 154 104 166 110 166 120 C 166 132 148 145 148 145 C 148 145 130 132 130 120 Z" fill="#D9A441"/>
+            </g>
+            <g opacity="0.5">
+              <path d="M 380 100 C 380 94 388 90 392 97 C 396 90 404 94 404 100 C 404 108 392 116 392 116 C 392 116 380 108 380 100 Z" fill="#D9A441"/>
+            </g>
+
+            <!-- Stars -->
+            <text x="52" y="98" font-size="22" fill="#D9A441" opacity="0.5" font-family="serif">✦</text>
+            <text x="470" y="118" font-size="18" fill="#D9A441" opacity="0.45" font-family="serif">✦</text>
+            <text x="492" y="290" font-size="13" fill="#D9A441" opacity="0.4" font-family="serif">✦</text>
+            <text x="30" y="310" font-size="11" fill="#8B5E3C" opacity="0.35" font-family="serif">✦</text>
+          </svg>
+
+          <!-- Badge over the image -->
+          <div class="hero__img-badge">
+            <span>🐾</span>
+            <span>Pets felizes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BENEFÍCIOS ===================== -->
+  <section class="benefits" id="beneficios">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Por que escolher a Pet Fort?</span>
+        <h2 class="section-title">Tudo que seu pet merece, <span class="highlight">em um só lugar.</span></h2>
+        <p class="section-subtitle">Compromisso, qualidade e amor em cada produto que vendemos.</p>
+      </div>
+
+      <div class="benefits__grid">
+        <div class="benefit-card reveal">
+          <div class="benefit-card__icon-wrap">
+            <svg class="benefit-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="1" x2="12" y2="23"/>
+              <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+            </svg>
+          </div>
+          <h3>Melhor preço da região</h3>
+          <p>Trabalhamos com os melhores fornecedores para garantir qualidade com o menor preço para você e seu pet.</p>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-card__icon-wrap">
+            <svg class="benefit-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+          <h3>Atendimento humanizado</h3>
+          <p>Cada pet é único. Nosso atendimento é personalizado, com carinho e atenção para cada necessidade.</p>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-card__icon-wrap">
+            <svg class="benefit-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="1" y="3" width="15" height="13"/>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+              <circle cx="5.5" cy="18.5" r="2.5"/>
+              <circle cx="18.5" cy="18.5" r="2.5"/>
+            </svg>
+          </div>
+          <h3>Entrega rápida</h3>
+          <p>Receba os produtos no conforto da sua casa. Entregamos com agilidade e segurança para sua região.</p>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-card__icon-wrap">
+            <svg class="benefit-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3>Produtos de qualidade</h3>
+          <p>Somente marcas reconhecidas e aprovadas por veterinários para garantir a saúde do seu pet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SOBRE ===================== -->
+  <section class="about" id="sobre">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__content reveal">
+          <span class="section-tag">Nossa história</span>
+          <h2 class="section-title">Feito com <span class="highlight">amor</span> para quem você ama.</h2>
+          <p>A Pet Fort Rações nasceu do amor pelos animais e da vontade de oferecer o melhor para os pets de São José do Rio Preto. Aqui, cada cliente é tratado como família e cada pet como se fosse nosso.</p>
+          <p>Nosso atendimento vai além da venda: oferecemos orientação especializada, produtos de qualidade e atenção personalizada. Por isso, conquistamos a confiança de centenas de famílias na região.</p>
+
+          <div class="about__trust-list">
+            <div class="trust-item">
+              <div class="trust-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <span>Produtos selecionados por especialistas</span>
+            </div>
+            <div class="trust-item">
+              <div class="trust-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <span>Equipe treinada e apaixonada por pets</span>
+            </div>
+            <div class="trust-item">
+              <div class="trust-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <span>Avaliações 5 estrelas no Google</span>
+            </div>
+            <div class="trust-item">
+              <div class="trust-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <span>Atendimento próximo e de confiança</span>
+            </div>
+          </div>
+
+          <a href="https://wa.me/5517988296879" class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+            Fale conosco agora
+          </a>
+        </div>
+
+        <div class="about__stats reveal">
+          <div class="stats__grid">
+            <div class="stat-card">
+              <div class="stat-card__number" data-target="5" data-decimal="1">0.0</div>
+              <div class="stat-card__stars">⭐⭐⭐⭐⭐</div>
+              <div class="stat-card__label">Estrelas no Google</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-card__number" data-target="500">0</div>
+              <div class="stat-card__label">Clientes satisfeitos</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-card__number" data-target="100" data-suffix="%">0</div>
+              <div class="stat-card__label">Atendimento personalizado</div>
+            </div>
+
+            <div class="stat-card stat-card--feature">
+              <div class="stat-card__emoji">🐾</div>
+              <p>"Tratamos cada pet como se fosse nosso."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRODUTOS ===================== -->
+  <section class="products" id="produtos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Nossos produtos</span>
+        <h2 class="section-title">Tudo que seu pet <span class="highlight">precisa e ama.</span></h2>
+        <p class="section-subtitle">Selecionamos as melhores marcas do mercado para cuidar de quem você ama.</p>
+      </div>
+
+      <div class="products__grid">
+        <!-- Card: Cães -->
+        <article class="product-card reveal">
+          <div class="product-card__media">
+            <div class="product-card__bg product-card__bg--dogs" aria-hidden="true">
+              <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="150" cy="140" rx="100" ry="60" fill="rgba(255,255,255,0.08)"/>
+                <circle cx="200" cy="110" r="55" fill="rgba(255,255,255,0.08)"/>
+                <ellipse cx="175" cy="82" rx="20" ry="34" fill="rgba(255,255,255,0.06)" transform="rotate(-15 175 82)"/>
+                <ellipse cx="225" cy="82" rx="20" ry="34" fill="rgba(255,255,255,0.06)" transform="rotate(15 225 82)"/>
+                <text x="150" y="185" text-anchor="middle" font-size="90" opacity="0.35">🐕</text>
+              </svg>
+            </div>
+            <div class="product-card__overlay">
+              <span class="product-card__tag">Rações</span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <h3>Rações para Cães</h3>
+            <p>As melhores marcas para todas as raças, idades e portes. Nutrição completa e balanceada.</p>
+            <a href="https://wa.me/5517988296879" class="product-card__link" target="_blank" rel="noopener">
+              Consultar preço
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card: Gatos -->
+        <article class="product-card reveal">
+          <div class="product-card__media">
+            <div class="product-card__bg product-card__bg--cats" aria-hidden="true">
+              <text x="150" y="165" text-anchor="middle" font-size="110" opacity="0.35">🐈</text>
+            </div>
+            <div class="product-card__overlay">
+              <span class="product-card__tag">Rações</span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <h3>Rações para Gatos</h3>
+            <p>Rações úmidas e secas de alta qualidade para manter seu felino saudável e feliz.</p>
+            <a href="https://wa.me/5517988296879" class="product-card__link" target="_blank" rel="noopener">
+              Consultar preço
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card: Petiscos -->
+        <article class="product-card reveal">
+          <div class="product-card__media">
+            <div class="product-card__bg product-card__bg--treats" aria-hidden="true">
+              <text x="150" y="165" text-anchor="middle" font-size="110" opacity="0.35">🦴</text>
+            </div>
+            <div class="product-card__overlay">
+              <span class="product-card__tag">Petiscos</span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <h3>Petiscos</h3>
+            <p>Snacks deliciosos e nutritivos para recompensar e treinar seu pet com amor e saúde.</p>
+            <a href="https://wa.me/5517988296879" class="product-card__link" target="_blank" rel="noopener">
+              Consultar preço
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card: Acessórios -->
+        <article class="product-card reveal">
+          <div class="product-card__media">
+            <div class="product-card__bg product-card__bg--accessories" aria-hidden="true">
+              <text x="150" y="165" text-anchor="middle" font-size="110" opacity="0.35">🎾</text>
+            </div>
+            <div class="product-card__overlay">
+              <span class="product-card__tag">Acessórios</span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <h3>Acessórios</h3>
+            <p>Coleiras, brinquedos, caminhas e tudo que seu pet precisa para se sentir especial.</p>
+            <a href="https://wa.me/5517988296879" class="product-card__link" target="_blank" rel="noopener">
+              Consultar preço
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== AVALIAÇÕES ===================== -->
+  <section class="reviews" id="avaliacoes">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Avaliações reais</span>
+        <h2 class="section-title">O que nossos clientes <span class="highlight">dizem sobre nós.</span></h2>
+        <div class="reviews__google-badge">
+          <span class="reviews__google-g">G</span>
+          <div>
+            <div class="reviews__stars-row">⭐⭐⭐⭐⭐</div>
+            <span><strong>5.0</strong> no Google</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reviews__grid">
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="reviewer__avatar reviewer__avatar--s">S</div>
+            <div class="reviewer__info">
+              <strong>Silvia</strong>
+              <div class="review-card__stars">⭐⭐⭐⭐⭐</div>
+            </div>
+            <div class="review-card__google">G</div>
+          </div>
+          <blockquote>
+            "Loja maravilhosa, sempre encontro tudo que preciso para meus pets. Atendimento excelente e produtos de qualidade!"
+          </blockquote>
+          <span class="review-card__source">Avaliação no Google</span>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="reviewer__avatar reviewer__avatar--r">R</div>
+            <div class="reviewer__info">
+              <strong>Renata</strong>
+              <div class="review-card__stars">⭐⭐⭐⭐⭐</div>
+            </div>
+            <div class="review-card__google">G</div>
+          </div>
+          <blockquote>
+            "Bom atendimento, equipe simpática e educada. Super indico para todos que têm pets! Preços ótimos também."
+          </blockquote>
+          <span class="review-card__source">Avaliação no Google</span>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="reviewer__avatar reviewer__avatar--m">M</div>
+            <div class="reviewer__info">
+              <strong>Marcos</strong>
+              <div class="review-card__stars">⭐⭐⭐⭐⭐</div>
+            </div>
+            <div class="review-card__google">G</div>
+          </div>
+          <blockquote>
+            "Melhor pet shop da região! Produtos variados, preços justos e atendimento top. Meu cachorro adora as rações daqui."
+          </blockquote>
+          <span class="review-card__source">Avaliação no Google</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA FINAL ===================== -->
+  <section class="cta" id="contato">
+    <div class="cta__bg-decor" aria-hidden="true">
+      <div class="cta__circle cta__circle--1"></div>
+      <div class="cta__circle cta__circle--2"></div>
+      <div class="cta__paws">🐾🐾🐾🐾🐾</div>
+    </div>
+    <div class="container">
+      <div class="cta__content reveal">
+        <span class="section-tag section-tag--light">Vamos conversar?</span>
+        <h2 class="cta__title">Seu pet merece o <span class="cta__highlight">melhor cuidado.</span></h2>
+        <p class="cta__text">Fale conosco agora pelo WhatsApp e encontre exatamente o que seu pet precisa com o melhor preço da região.</p>
+        <div class="cta__actions">
+          <a href="https://wa.me/5517988296879" class="btn btn--white btn--lg" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Entrar em contato
+          </a>
+          <a href="tel:+5517988296879" class="btn btn--outline-white btn--lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.09 6.09l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            (17) 98829-6879
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- Brand -->
+        <div class="footer__brand">
+          <a href="#home" class="footer__logo">
+            <span class="logo__paw">🐾</span>
+            <div class="logo__text">
+              <span class="logo__name">Pet Fort</span>
+              <span class="logo__sub">Rações</span>
+            </div>
+          </a>
+          <p>Cuidando com amor dos pets de São José do Rio Preto - SP. O melhor para quem faz parte da sua família.</p>
+          <div class="footer__social">
+            <a href="https://wa.me/5517988296879" class="social-btn" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <nav class="footer__links" aria-label="Links rápidos">
+          <h4>Links rápidos</h4>
+          <ul>
+            <li><a href="#home">Início</a></li>
+            <li><a href="#beneficios">Benefícios</a></li>
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#avaliacoes">Avaliações</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contact -->
+        <div class="footer__contact">
+          <h4>Contato</h4>
+          <ul class="contact-list">
+            <li class="contact-list__item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.09 6.09l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <a href="tel:+5517988296879">(17) 98829-6879</a>
+            </li>
+            <li class="contact-list__item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <address>Rua Aparecida do Taboado, 2573 - Eldorado, São José do Rio Preto - SP</address>
+            </li>
+            <li class="contact-list__item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <span>petfortracoes@gmail.com</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hours -->
+        <div class="footer__hours">
+          <h4>Horário de funcionamento</h4>
+          <ul class="hours-list">
+            <li class="hours-list__item">
+              <span>Segunda a Sexta</span>
+              <strong>8h às 18h</strong>
+            </li>
+            <li class="hours-list__item">
+              <span>Sábado</span>
+              <strong>8h às 13h</strong>
+            </li>
+            <li class="hours-list__item hours-list__item--closed">
+              <span>Domingo</span>
+              <strong>Fechado</strong>
+            </li>
+          </ul>
+          <div class="footer__map-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>Eldorado, São José do Rio Preto - SP</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2025 Pet Fort Rações. Todos os direitos reservados.</p>
+        <p>Feito com 🐾 para São José do Rio Preto - SP</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== WHATSAPP FLOAT ===================== -->
+  <a href="https://wa.me/5517988296879" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg class="whatsapp-float__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="whatsapp-float__label">Fale conosco!</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
